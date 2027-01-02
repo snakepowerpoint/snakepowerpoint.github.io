@@ -133,8 +133,4 @@ image_caption:
   class_name: #if you wanna customize the style for the caption,you can assign a class name, default is 'image-caption'
   
 # Deployment
-## Docs: https://hexo.io/docs/one-command-deployment
-deploy:
-  type: git
-  repo: https://github.com/snakepowerpoint/snakepowerpoint.github.io
-  branch: master
+## 推送到 main 後由 GitHub Actions 自動部署，見 .github/workflows/deploy.yml
